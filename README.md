@@ -1,4 +1,6 @@
 # cubed
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25785775.svg)](https://doi.org/10.5281/zenodo.25785775)
+
 A Python implementation of the subroutine for calculating curvature vorticity and curvature.
 https://sites.google.com/view/cubed/
 
