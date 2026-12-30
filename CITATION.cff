@@ -5,6 +5,10 @@ authors:
     given-names: Satoru
 title: "cubed"
 license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25785775
+    description: "The concept DOI for all versions of this software."
 repository-code: "https://gitlab.com/sokajima-climate/cubed"
 type: software
 url: "https://sites.google.com/view/cubed/"
